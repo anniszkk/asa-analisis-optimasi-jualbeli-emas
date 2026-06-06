@@ -1,0 +1,191 @@
+
+FASE 2: MENJALANKAN EKSPERIMEN UTAMA DENGAN PARAMETER TERBAIK
+
+
+Skenario: n=50, k=1 | n=50 hari | k=1 transaksi
+
+[BF]  Profit: $316.68 | Waktu: 1.438 ms
+
+      Transaksi: [(2, 37)]
+
+[DP]  Profit: $316.68 | Waktu: 0.08 ms
+
+      Transaksi: [(2, 37)]
+
+[SA]  Profit: $316.68 | Waktu: 26.95 ms
+
+      Transaksi: [(2, 37)]
+
+      SA Params: {'T_start': 100.0, 'T_end': 0.1, 'cooling_rate': 0.99, 'max_iter': 5000, 'acceptance_rate_pct': 87.18, 'iterations_done': 5000}
+
+
+
+  Gap SA vs DP: $0.00 (0.00%)
+
+
+Skenario: n=50, k=2 | n=50 hari | k=2 transaksi
+
+[BF]  Profit: $399.89 | Waktu: 637.733 ms
+
+      Transaksi: [(2, 37), (41, 49)]
+
+[DP]  Profit: $399.89 | Waktu: 0.171 ms
+
+      Transaksi: [(2, 37), (41, 49)]
+
+[SA]  Profit: $399.89 | Waktu: 44.013 ms
+
+      Transaksi: [(2, 37), (41, 49)]
+
+      SA Params: {'T_start': 100.0, 'T_end': 0.1, 'cooling_rate': 0.99, 'max_iter': 5000, 'acceptance_rate_pct': 87.42, 'iterations_done': 5000}
+
+
+
+  Gap SA vs DP: $0.00 (0.00%)
+
+
+Skenario: n=50, k=3 | n=50 hari | k=3 transaksi
+
+[BF]  Profit: $442.87 | Waktu: 240051.435 ms
+
+      Transaksi: [(2, 30), (31, 37), (41, 49)]
+
+[DP]  Profit: $442.87 | Waktu: 0.088 ms
+
+      Transaksi: [(2, 30), (31, 37), (41, 49)]
+
+[SA]  Profit: $402.82 | Waktu: 23.407 ms
+
+      Transaksi: [(7, 30), (31, 35), (41, 49)]
+
+      SA Params: {'T_start': 100.0, 'T_end': 0.1, 'cooling_rate': 0.99, 'max_iter': 5000, 'acceptance_rate_pct': 87.3, 'iterations_done': 5000}
+
+
+
+  Gap SA vs DP: $40.05 (9.04%)
+
+
+Skenario: n=100, k=1 | n=100 hari | k=1 transaksi
+
+[BF]  Profit: $795.68 | Waktu: 22.258 ms
+
+      Transaksi: [(2, 87)]
+
+[DP]  Profit: $795.68 | Waktu: 0.071 ms
+
+      Transaksi: [(2, 87)]
+
+[SA]  Profit: $795.68 | Waktu: 17.462 ms
+
+      Transaksi: [(2, 87)]
+
+      SA Params: {'T_start': 100.0, 'T_end': 0.1, 'cooling_rate': 0.99, 'max_iter': 5000, 'acceptance_rate_pct': 71.7, 'iterations_done': 5000}
+
+
+
+  Gap SA vs DP: $0.00 (0.00%)
+
+
+Skenario: n=100, k=2 | n=100 hari | k=2 transaksi
+
+[BF]  Profit: $986.41 | Waktu: 10728.995 ms
+
+      Transaksi: [(2, 76), (85, 87)]
+
+[DP]  Profit: $986.41 | Waktu: 0.447 ms
+
+      Transaksi: [(2, 76), (85, 87)]
+
+[SA]  Profit: $941.05 | Waktu: 26.764 ms
+
+      Transaksi: [(2, 64), (68, 76)]
+
+      SA Params: {'T_start': 100.0, 'T_end': 0.1, 'cooling_rate': 0.99, 'max_iter': 5000, 'acceptance_rate_pct': 74.5, 'iterations_done': 5000}
+
+
+
+  Gap SA vs DP: $45.36 (4.60%)
+
+
+Skenario: n=100, k=3 | n=100 hari | k=3 transaksi
+
+[BF]  Profit: $1139.14 | Waktu: 13495219.136 ms
+
+      Transaksi: [(2, 64), (68, 76), (85, 87)]
+
+[DP]  Profit: $1139.14 | Waktu: 4.245 ms
+
+      Transaksi: [(2, 64), (68, 76), (85, 87)]
+
+[SA]  Profit: $1018.74 | Waktu: 29.798 ms
+
+      Transaksi: [(3, 37), (41, 87), (93, 98)]
+
+      SA Params: {'T_start': 100.0, 'T_end': 0.1, 'cooling_rate': 0.99, 'max_iter': 5000, 'acceptance_rate_pct': 76.9, 'iterations_done': 5000}
+
+
+
+  Gap SA vs DP: $120.40 (10.57%)
+
+
+Skenario: n=200, k=2 | n=200 hari | k=2 transaksi
+
+[BF]  Profit: $1659.16 | Waktu: 104393.468 ms
+
+      Transaksi: [(2, 87), (93, 198)]
+
+[DP]  Profit: $1659.16 | Waktu: 0.225 ms
+
+      Transaksi: [(2, 87), (93, 198)]
+
+[SA]  Profit: $1659.16 | Waktu: 17.736 ms
+
+      Transaksi: [(2, 87), (93, 198)]
+
+      SA Params: {'T_start': 100.0, 'T_end': 0.1, 'cooling_rate': 0.99, 'max_iter': 5000, 'acceptance_rate_pct': 71.66, 'iterations_done': 5000}
+
+
+
+  Gap SA vs DP: $0.00 (0.00%)
+
+
+Skenario: n=321, k=2 | n=321 hari | k=2 transaksi
+
+[BF]  Profit: $3439.97 | Waktu: 706802.252 ms
+
+      Transaksi: [(2, 276), (279, 299)]
+
+[DP]  Profit: $3439.97 | Waktu: 0.368 ms
+
+      Transaksi: [(2, 276), (279, 299)]
+
+[SA]  Profit: $2558.42 | Waktu: 18.506 ms
+
+      Transaksi: [(125, 206), (213, 276)]
+
+      SA Params: {'T_start': 100.0, 'T_end': 0.1, 'cooling_rate': 0.99, 'max_iter': 5000, 'acceptance_rate_pct': 57.62, 'iterations_done': 5000}
+
+
+
+  Gap SA vs DP: $881.55 (25.63%)
+
+
+RINGKASAN HASIL EKSPERIMEN UTAMA
+
+  n  k  Brute Force_profit  Brute Force_time_ms  Dynamic Programming_profit  Dynamic Programming_time_ms  Simulated Annealing_profit  Simulated Annealing_time_ms
+
+ 50  1              316.68                1.438                      316.68                        0.080                      316.68                       26.950
+
+ 50  2              399.89              637.733                      399.89                        0.171                      399.89                       44.013
+
+ 50  3              442.87           240051.435                      442.87                        0.088                      402.82                       23.407
+
+100  1              795.68               22.258                      795.68                        0.071                      795.68                       17.462
+
+100  2              986.41            10728.995                      986.41                        0.447                      941.05                       26.764
+
+100  3             1139.14         13495219.136                     1139.14                        4.245                     1018.74                       29.798
+
+200  2             1659.16           104393.468                     1659.16                        0.225                     1659.16                       17.736
+
+321  2             3439.97           706802.252                     3439.97                        0.368                     2558.42                       18.506 
